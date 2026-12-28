@@ -2,7 +2,7 @@
 
 Техническая спецификация пост-квантовых адресов Bitcoin на базе Falcon-512, P2SH и опкода `OP_FALCONVERIFY`.
 
-**Авторы:** Silent58, radis  
+**Авторы:** Silent58, Radis  
 **Документ:** [PQ-spec.pdf](PQ-spec.pdf)
 
 ## Что внутри
@@ -20,4 +20,4 @@ PDF: 12 страниц A4, закладки по разделам, заполн�
 ## Контакты
 
 - Silent58 — [furry_drag0n.t.me](http://furry_drag0n.t.me/)
-- radis — [github.com/radis](https://github.com/radis)
+- Radis — [github.com/radis](https://github.com/radis)
