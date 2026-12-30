@@ -19,5 +19,5 @@ PDF: 12 страниц A4, закладки по разделам, заполн�
 
 ## Контакты
 
-- Silent58 — [furry_drag0n.t.me](http://furry_drag0n.t.me/)
+- Silent58
 - Radis — [github.com/radis](https://github.com/radis)
